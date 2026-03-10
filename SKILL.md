@@ -161,4 +161,3 @@ x theme use --vendor ohmyposh montys
 - [x starship](extensions/x-starship/SKILL.md) - Starship prompt module
 - [x ohmyposh](extensions/x-ohmyposh/SKILL.md) - Oh-My-Posh module
 - [x font](extensions/x-font/SKILL.md) - Font installation module
-- [Back to x-cmd Skill](../../SKILL.md)
